@@ -1,4 +1,3 @@
-
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
@@ -14,7 +13,7 @@ class EmbeddingEngine:
 
         self.model = SentenceTransformer(model_name)
 
-        self.dimension = self.model.get_sentence_embedding_dimension()
+        self.dimension = self.model.get_embedding_dimension()
 
         print(f"Embedding dimension: {self.dimension}")
 

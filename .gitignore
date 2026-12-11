@@ -8,4 +8,5 @@ storage/
 data/processed/
 models/
 *.log
-.ipynb_checkpoints/
+.ipynb_checkpoints/.pytest_cache/
+*.egg-info/
