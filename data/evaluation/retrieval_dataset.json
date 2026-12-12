@@ -1,25 +1,34 @@
 [
-  {
-    "query_id": "q1",
-    "query": "How many annual paid leave days are available?",
-    "relevant": {
-      "24 days of annual paid leave": 2,
-      "carry forward up to 10 unused annual leave days": 1
-    }
-  },
-  {
-    "query_id": "q2",
-    "query": "How many unused leave days can I carry into next year?",
-    "relevant": { "carry forward up to 10 unused annual leave days": 2 }
-  },
-  {
-    "query_id": "q3",
-    "query": "Who do I send a sick leave request to?",
-    "relevant": { "submitted to the reporting manager": 2 }
-  },
-  {
-    "query_id": "q4",
-    "query": "How far in advance must vacation be requested?",
-    "relevant": { "at least 7 days before the intended leave date": 2 }
-  }
+  {"query_id": "q1", "query": "How many annual paid leave days are available?",
+   "relevant": {"24 days of annual paid leave": 2, "carry forward up to 10 unused annual leave days": 1}},
+  {"query_id": "q2", "query": "How many unused leave days can I carry into next year?",
+   "relevant": {"carry forward up to 10 unused annual leave days": 2}},
+  {"query_id": "q3", "query": "Who do I send a sick leave request to?",
+   "relevant": {"submitted to the reporting manager": 2}},
+  {"query_id": "q4", "query": "How far in advance must vacation be requested?",
+   "relevant": {"at least 7 days before the intended leave date": 2}},
+  {"query_id": "q5", "query": "How long do I have to submit travel receipts after a trip?",
+   "relevant": {"within 30 days of returning from the trip": 2}},
+  {"query_id": "q6", "query": "What is the deadline for filing an expense claim?",
+   "relevant": {"within 30 days of the purchase": 2}},
+  {"query_id": "q7", "query": "How much will the company pay for a hotel?",
+   "relevant": {"reimbursed up to 150 dollars per night": 2}},
+  {"query_id": "q8", "query": "How many days a week can I work from home?",
+   "relevant": {"up to three days per week": 2}},
+  {"query_id": "q9", "query": "Do I get money to set up my home workspace?",
+   "relevant": {"home office stipend of 500 dollars": 2}},
+  {"query_id": "q10", "query": "Do I need sign-off before buying something expensive?",
+   "relevant": {"above 500 dollars require written approval": 2}},
+  {"query_id": "q11", "query": "When will I be paid back for approved expenses?",
+   "relevant": {"paid in the next monthly payroll cycle": 2}},
+  {"query_id": "q12", "query": "What hours must remote staff be reachable?",
+   "relevant": {"core hours from 10 am to 4 pm": 2}},
+  {"query_id": "q13", "query": "Which flight class is allowed for short trips?",
+   "relevant": {"economy class unless the flight exceeds six hours": 2}},
+  {"query_id": "q14", "query": "Can I claim back the cost of drinks?",
+   "relevant": {"alcohol are not reimbursable": 2}},
+  {"query_id": "q15", "query": "How much notice is needed before an overseas business trip?",
+   "relevant": {"at least 14 days before booking international travel": 2}},
+  {"query_id": "q16", "query": "What is the daily food allowance when travelling?",
+   "relevant": {"daily meal allowance of 40 dollars": 2}}
 ]
