@@ -79,6 +79,7 @@ class QdrantStore:
 
             payload = {
                 "text": chunk.text,
+                "chunk_id": chunk.chunk_id,
                 **chunk.metadata
             }
 
