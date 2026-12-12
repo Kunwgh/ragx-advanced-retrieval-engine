@@ -1,12 +1,25 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
-.env
-.DS_Store
+*.py[cod]
+*.egg-info/
+.pytest_cache/
 
+# Virtual environment
+.venv/
+venv/
+
+# Environment
+.env
+
+# Local data and models
 storage/
 data/processed/
 models/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS and logs
+.DS_Store
 *.log
-.ipynb_checkpoints/.pytest_cache/
-*.egg-info/
+.venv-*/

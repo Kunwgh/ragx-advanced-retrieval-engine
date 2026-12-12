@@ -1,0 +1,25 @@
+[
+  {
+    "query_id": "q1",
+    "query": "How many annual paid leave days are available?",
+    "relevant": {
+      "24 days of annual paid leave": 2,
+      "carry forward up to 10 unused annual leave days": 1
+    }
+  },
+  {
+    "query_id": "q2",
+    "query": "How many unused leave days can I carry into next year?",
+    "relevant": { "carry forward up to 10 unused annual leave days": 2 }
+  },
+  {
+    "query_id": "q3",
+    "query": "Who do I send a sick leave request to?",
+    "relevant": { "submitted to the reporting manager": 2 }
+  },
+  {
+    "query_id": "q4",
+    "query": "How far in advance must vacation be requested?",
+    "relevant": { "at least 7 days before the intended leave date": 2 }
+  }
+]
