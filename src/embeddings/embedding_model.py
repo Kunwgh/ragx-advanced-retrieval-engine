@@ -13,7 +13,13 @@ class EmbeddingEngine:
 
         self.model = SentenceTransformer(model_name)
 
-        self.dimension = self.model.get_embedding_dimension()
+        for p in self.model.parameters():
+            p.data = p.data.clone()
+        for b in self.model.buffers():
+            b.data = b.data.clone()
+        self.model.eval()
+
+        self.dimension = self.model.get_sentence_embedding_dimension()
 
         print(f"Embedding dimension: {self.dimension}")
 
