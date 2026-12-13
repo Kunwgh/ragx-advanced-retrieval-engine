@@ -20,8 +20,8 @@
 
 <table>
 <tr>
-<td width="50%" align="center"><b>✅ Grounded answer with sources</b><br><br><img src="docs/screenshot-answer.png" alt="RAGX answering with cited sources"></td>
-<td width="50%" align="center"><b>🛑 Refuses when the documents don't say</b><br><br><img src="docs/screenshot-refusal.png" alt="RAGX refusing an unanswerable question"></td>
+<td width="50%" align="center"><b>✅ Grounded answer with sources</b><br><br><img src="docs/screenshot-refusal.png" alt="RAGX answering with cited sources"></td>
+<td width="50%" align="center"><b>🛑 Refuses when the documents don't say</b><br><br><img src="docs/screenshot-answer.png" alt="RAGX refusing an unanswerable question"></td>
 </tr>
 </table>
 
