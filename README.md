@@ -189,10 +189,6 @@ data/              sample documents, evaluation dataset and reports
 - [x] Benchmark with Recall@K, Precision@K, MRR, nDCG@K
 - [x] Streamlit chat UI
 - [x] Query rewriting
-- [ ] Weighted RRF and BM25 tuning with a held-out query set
-- [ ] Multi-query retrieval and metadata filters
-- [ ] FastAPI backend
-- [ ] Docker and CI
 
 ---
 
