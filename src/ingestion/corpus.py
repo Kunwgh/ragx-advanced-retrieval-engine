@@ -2,11 +2,13 @@ from pathlib import Path
 
 from src.ingestion.document_loader import DocumentLoader
 from src.ingestion.chunking import DocumentChunker
+import os
+
 
 DOCUMENT_DIR = Path("data/documents")
 EXTENSIONS = {".txt", ".pdf", ".docx"}
-CHUNK_SIZE = 150
-CHUNK_OVERLAP = 30
+CHUNK_SIZE = int(os.environ.get("RAGX_CHUNK_SIZE", 150))
+CHUNK_OVERLAP = int(os.environ.get("RAGX_CHUNK_OVERLAP", 30))
 
 
 def load_corpus_chunks(document_dir=DOCUMENT_DIR):

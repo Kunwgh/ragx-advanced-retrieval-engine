@@ -23,3 +23,9 @@ models/
 .DS_Store
 *.log
 .venv-*/
+data/documents/Kunal_Resume.pdf
+data/documents/*
+!data/documents/employee_policy.txt
+!data/documents/travel_policy.txt
+!data/documents/remote_work_policy.txt
+!data/documents/expense_policy.txt
